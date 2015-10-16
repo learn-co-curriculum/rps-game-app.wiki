@@ -28,7 +28,7 @@
 * If your model ```BELONGS_TO```  something than it MUST have the foreign key of what it belongs to.
 
 #####has\_many 
-*  If 'artist' ```has_many``` of 'songs' then 'songs' ```belongs_to``` 'artist'
+*  If 'artist' ```has_many``` 'songs' then 'songs' ```belongs_to``` 'artist'
 
 #####has_many through
 * In the case of a many to many relationship, you must create a JOIN table. 
